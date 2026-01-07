@@ -1,0 +1,163 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* ===============================
+   PAGE LAYOUT
+================================ */
+.employee-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #f4f6f8;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.employee-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.employee-header h2 {
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   MAIN CONTENT
+================================ */
+.main-content {
+  flex: 1; /* pushes footer down */
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.btn {
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+  border-radius: 4px;
+}
+
+.btn.primary {
+  background-color: #0d6efd;
+}
+
+.btn.info {
+  background-color: #0dcaf0;
+}
+
+.btn.danger {
+  background-color: #dc3545;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 6px;
+}
+
+.footer {
+  width: 100%;
+  min-height: 50px;
+  background-color: rgb(21, 19, 18);
+  color: aquamarine;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #343a40;
+  color: white;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.action-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ===============================
+   FOOTER (RESPONSIVE)
+================================ */
+.footer {
+  width: 100%;
+  min-height: 50px;
+  background-color: rgb(21, 19, 18);
+  color: aquamarine;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* ===============================
+   TABLET
+================================ */
+@media (max-width: 768px) {
+  .employee-page {
+    padding: 15px;
+  }
+
+  th, td {
+    font-size: 14px;
+  }
+
+  .employee-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+@media (max-width: 480px) {
+  th, td {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
